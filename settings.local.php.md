@@ -1,4 +1,4 @@
-`<?php
+<?php
 
 /**
  * @file
@@ -110,4 +110,4 @@ $settings['hash_salt'] = 'WHATEVER';
 // Stage file Proxy
 $config['stage_file_proxy.settings']['origin'] = 'http://dev-reher.pantheonsite.io';
 
-$settings['skip_permissions_hardening'] = TRUE;`
+$settings['skip_permissions_hardening'] = TRUE;
